@@ -1,8 +1,17 @@
 import type { Metadata, Viewport } from "next";
-import { Inter } from "next/font/google";
+import { Plus_Jakarta_Sans, Noto_Sans_Tamil } from "next/font/google";
 import "./globals.css";
 
-const inter = Inter({ subsets: ["latin"], weight: ["400", "500", "600", "700"] });
+const inter = Plus_Jakarta_Sans({ subsets: ["latin"] });
+const tamil = Noto_Sans_Tamil({ subsets: ["tamil"] });
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  maximumScale: 5,
+  viewportFit: "cover",
+  themeColor: "#13B8A6",
+};
 
 export const metadata: Metadata = {
   title: "LifeLink — Connecting People. Empowering Communities.",
@@ -11,11 +20,6 @@ export const metadata: Metadata = {
   manifest: "/manifest.json",
 };
 
-export const viewport: Viewport = {
-  themeColor: "#101D32",
-  width: "device-width",
-  initialScale: 1,
-};
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
