@@ -18,7 +18,12 @@ export const metadata: Metadata = {
   description:
     "A centralized community assistance, volunteer coordination, blood donor connect, and social impact platform.",
   manifest: "/manifest.json",
+  icons: {
+    icon: "/icon-192.png",
+    apple: "/icon-512.png",
+  },
 };
+
 
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
